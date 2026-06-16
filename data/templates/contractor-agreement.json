@@ -1,0 +1,15 @@
+{
+  "slug": "contractor-agreement",
+  "title": "Contractor Agreement",
+  "description": "Independent contractor agreement intake.",
+  "schema": {
+    "type": "object",
+    "required": ["companyName", "contractorName", "paymentTerms"],
+    "properties": {
+      "companyName": { "type": "string", "title": "Company name" },
+      "contractorName": { "type": "string", "title": "Contractor name" },
+      "paymentTerms": { "type": "string", "title": "Payment terms" },
+      "workDescription": { "type": "string", "title": "Work description" }
+    }
+  }
+}

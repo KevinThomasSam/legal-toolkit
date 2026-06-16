@@ -1,0 +1,15 @@
+{
+  "slug": "llc-operating-agreement",
+  "title": "LLC Operating Agreement",
+  "description": "Starter operating agreement intake for a member-managed LLC.",
+  "schema": {
+    "type": "object",
+    "required": ["llcName", "state", "memberName"],
+    "properties": {
+      "llcName": { "type": "string", "title": "LLC name" },
+      "state": { "type": "string", "title": "Formation state" },
+      "memberName": { "type": "string", "title": "Member name" },
+      "ownershipPercent": { "type": "number", "title": "Ownership percent" }
+    }
+  }
+}

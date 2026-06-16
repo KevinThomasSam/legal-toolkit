@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@plugin "daisyui" {
+  themes: corporate --default, coffee, forest, business;
+}
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  background: #f8f7f3;
+  color: #172026;
+}

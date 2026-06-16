@@ -1,0 +1,15 @@
+{
+  "slug": "mutual-nda",
+  "title": "Mutual NDA",
+  "description": "Basic mutual confidentiality agreement intake.",
+  "schema": {
+    "type": "object",
+    "required": ["partyA", "partyB", "state", "effectiveDate"],
+    "properties": {
+      "partyA": { "type": "string", "title": "Party A legal name" },
+      "partyB": { "type": "string", "title": "Party B legal name" },
+      "state": { "type": "string", "title": "Governing state" },
+      "effectiveDate": { "type": "string", "title": "Effective date", "format": "date" }
+    }
+  }
+}
